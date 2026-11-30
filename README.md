@@ -1,1 +1,1 @@
-Go Language Tutorial
+Learning Go.
